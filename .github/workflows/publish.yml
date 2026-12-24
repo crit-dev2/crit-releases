@@ -1,0 +1,42 @@
+# Publishes the update waiting on the "next" branch: Crit-Setup.exe, latest.json and notes.md.
+# It runs only when someone presses Run workflow, and publishes nothing if a file isn't exactly right.
+name: Publish the update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: github.ref == 'refs/heads/main'
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Get the files
+        run: git clone --quiet --depth 1 --branch next "https://github.com/$GH_REPO.git" next
+      - name: Check them
+        working-directory: next
+        run: |
+          stop() { echo "::error::$1"; exit 1; }
+          version=$(jq -r .version latest.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || stop "The version isn't a number like 1.2.3."
+          [ "$(jq -r .size latest.json)" = "$(stat -c %s Crit-Setup.exe)" ] || stop "The setup isn't the size it should be."
+          [ "$(jq -r .sha256 latest.json)" = "$(sha256sum Crit-Setup.exe | cut -d ' ' -f 1)" ] || stop "The setup isn't the file that was tested."
+          [ "$(jq -r .url latest.json)" = "https://github.com/$GH_REPO/releases/download/v$version/Crit-Setup.exe" ] || stop "The download address is wrong."
+          [ -s notes.md ] || stop "The notes are missing."
+          now=$(gh release list --limit 1 --json tagName --jq '.[0].tagName // "v0.0.0"')
+          [ "$now" != "v$version" ] || stop "Crit $version is already out."
+          [ "$(printf '%s\n%s\n' "${now#v}" "$version" | sort -V | tail -1)" = "$version" ] || stop "Crit $version is older than ${now#v}."
+          echo "version=$version" >> "$GITHUB_ENV"
+      - name: Publish
+        working-directory: next
+        run: |
+          gh release create "v$version" Crit-Setup.exe latest.json --target main --title "Crit $version" --notes-file notes.md --latest
+          echo "Crit $version is out." >> "$GITHUB_STEP_SUMMARY"
