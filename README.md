@@ -9,3 +9,6 @@ Once it's on your PC, it updates itself.
 Windows may say it protected your PC, as it does with new apps. Choose More info, then Run anyway.
 
 Questions, bugs and ideas: critapp.help@gmail.com
+
+Crit is made with the help of AI tools and directed by a person. It is independent: no store or game maker made it,
+endorsed it or sponsors it. Game covers, logos and names belong to their owners.
