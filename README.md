@@ -1,12 +1,20 @@
 <p align="center"><img src="pictures/crit.png" width="96" alt=""></p>
 <h1 align="center">Crit</h1>
-<p align="center"><b>Every game on your PC, in one place.</b><br>Free for Windows 10 and 11, in English, Arabic and Spanish.</p>
-<p align="center"><a href="https://github.com/crit-dev2/crit-releases/releases/latest/download/Crit-Setup.exe"><b>Download Crit</b></a></p>
+<p align="center"><b>All your games. One place.</b><br>Free for Windows 10 and 11, in English, Arabic, French, German, Portuguese (Brazil) and Spanish.</p>
+<p align="center"><a href="https://github.com/crit-dev2/crit-releases/releases/latest/download/Crit-Setup.exe"><b>Download Crit</b></a> · <a href="https://crit-dev2.github.io">Website</a></p>
 
 ![Crit's Launchpad, with the games on the PC in a row](pictures/launchpad.jpg)
 
-Crit finds your games from Steam, Epic Games, Xbox, Battle.net and more, and starts any of them in one click.
-Once it's on your PC, it updates itself.
+Games from Steam, Epic Games, Xbox, Battle.net and more, all in one app and one click away.
+After that it updates itself.
+
+- **Console mode**: games on the whole screen, for a TV and a controller.
+- **Clips**: something good happened? One key saves it, and it's ready to send.
+- **The phone** right next to the game: FPS, temperatures and clips.
+- **Lag guard**: shows where the lag comes from, and slows the download that causes it.
+- **Any look**: colors, fonts, menus, layouts and backgrounds, and a code to share it.
+
+During a game it steps aside and the game gets the memory.
 
 | All your games | Your playtime |
 | --- | --- |

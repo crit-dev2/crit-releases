@@ -1,6 +1,6 @@
 # What stays on your PC
 
-Effective 23 December 2026 · Crit 1.1 and later, and Anti-Gravity 1.0, and this website
+Effective 25 December 2026 · Crit 1.1 and later, and Anti-Gravity 1.0, and this website
 
 **The short version:** Crit has no account, no ads, no analytics and no tracking. It sends nothing about you to us, and we run no server that receives your data. What the app keeps stays on your PC, in files you can delete.
 
@@ -29,15 +29,17 @@ Everything below stays on your PC, in `%LOCALAPPDATA%\Crit` unless noted, protec
 | Settings and the lists you make (`settings.json`) | So the app remembers your choices | Delete the folder |
 | Favorites, Play Later, hidden and renamed games, games you added (`shelf.json`) | Your own lists | Change them in the app, or delete the folder |
 | Playtime (`playtime.json`, `session-live.json`) | Stats, and time played on each game's page | Preferences › Playing › Count playtime turns it off; Preferences › Your data › Clear playtime history removes it |
-| How each game ran: average and lowest FPS and temperatures (`runs.json`), kept only while the stats overlay shows | So a game's page can show when it gets slower | Turn off the stats overlay or Count playtime; Preferences › Your data › Clear playtime history removes it |
+| How each game ran (`runs.json`), kept only while the stats overlay shows: average and lowest FPS, temperatures, and what your PC was like then (the game's version, graphics driver, Windows version, screen size and rate, memory speed, and if Boost or the battery was on) | So a game's page can show when it gets slower and what changed | Turn off the stats overlay or Count playtime; Preferences › Your data › Clear playtime history removes it |
 | A backup you save yourself (Preferences › Your data) | To bring your settings, lists and playtime to another PC | Saved where you choose; delete it like any file |
 | Game pictures (`art\`) and the list of games found (`library-cache.json`) | So covers and your games show at once, without going online again | Delete the folder |
 | How things were before Boost and Tune-up (`boost-session.json`, `tweak-undo.json`) | So every change can be put back exactly, even after a crash | Turn the switches off first, then delete |
 | Sound levels you set over a game (`mixer.json`) and how apps sounded before (`mixer-before.json`) | So a game's levels come back next time, and other apps go back to how they were when it ends | Put back in the sound panel forgets a game's levels; or delete the files |
 | A short log and crash reports (`logs\`) | If something breaks, a report you can choose to send us. File paths and your Windows user name are taken out, and at most 10 reports are kept. | Delete the logs folder; turning crash reports off deletes unsent reports |
+| A picture you use as your crosshair (`crosshair\`), a small copy of yours | So it stays when you move or delete your own file. It never leaves your PC: copying a crosshair as a code never includes the picture | Pick another crosshair and delete the ones you saved with it, or delete the folder |
+| The results of your Boost tests (`boost-tests.json`): the game, when, and its FPS with Boost and without | To show what Boost did for that game | Delete the file |
 | The picture you choose as Crit's background (`backdrop\`), a copy of yours or of your desktop background | So it stays when you move or delete your own file. Copying a look as a code never includes the picture | Delete the folder, or pick another picture |
 | Smaller copies of game pictures (`art\thumbs\`) | So cards and lists use less memory | Delete the folder; copies unused for 60 days are removed by themselves |
-| Screenshots you take | Kept in `Pictures\Screenshots\Crit`, and clips in `Videos\Crit` | Delete them in the app (they go to the Recycle Bin) or in Explorer. Listening to one sound of a clip makes a copy in Crit's data folder, deleted when you close the clip. A copy you make to share is saved beside the clip |
+| Screenshots you take | Kept in `Pictures\Screenshots\Crit`, and clips in `Videos\Crit` | Delete them in the app (they go to the Recycle Bin) or in Explorer. Listening to one sound of a clip makes a copy in Crit's data folder, deleted when you close the clip. A copy you make to share is saved beside the clip, and the picture or video of a match in `Pictures\Crit`. What Crit makes only to send to a friend from your phone stays in its data folder until the next one takes its place |
 | Clips and screenshots you mark as favorites (`captures.json`) | So the ones you love are easy to find | Press the heart again; or delete the file |
 | The phones you let in (`phones.json`): what kind of phone, when you allowed it and when it was last here, and a scrambled copy of the key that phone keeps | So you allow a phone only once | Remove it on the Phone page; or delete the file |
 | A downloaded update (`updates\`) | Kept until it is put in, then removed | Preferences › Updates and about; or delete the folder |
@@ -61,7 +63,7 @@ Everything below stays on your PC, in `%LOCALAPPDATA%\Crit` unless noted, protec
 | Sending a crash report, only if you turn on Preferences › Your data › Send crash reports (off unless you turn it on) | Sentry (`ingest.sentry.io`), the service Crit uses to collect crash reports | What went wrong (the error text with file paths and your user name taken out), where in Crit's code, the Crit and Windows versions, and the time. Never your name, PC name, games, playtime, settings or files. Sentry sees the PC's IP address, as any website does; Crit doesn't send it, and Crit's Sentry project is set not to store it |
 | Opening a link or starting a game | Your browser or the game's own store | Their own privacy policies apply |
 
-**Crit on your phone** doesn’t use the internet. While you have it on, your PC answers phones on your own network only. A phone gets in after it has the code from your screen and you press Allow. It then sees your games, their pictures, your PC’s name and readings, the names and volume of apps making sound, and the clips and screenshots Crit saved, and can start games, save clips, change the sound and put the PC to sleep. The phone keeps one cookie, so you allow it only once. Your PC and phone talk over your own network without HTTPS, so use it on a network you trust. The Android app comes from your PC too. It shows that same page, finds your PC on your own network, keeps your PC’s address and that key, and connects to nothing else.
+**Crit on your phone** doesn’t use the internet. While you have it on, your PC answers phones on your own network only. A phone gets in after it has the code from your screen and you press Allow. It then sees your games, their pictures, how they ran, your PC’s name and readings, the names and volume of apps making sound, and the clips and screenshots Crit saved, and can start games, save clips, change the sound and put the PC to sleep. The phone keeps one cookie, so you allow it only once. Your PC and phone talk over your own network without HTTPS, so use it on a network you trust. The Android app comes from your PC too. It shows that same page, finds your PC on your own network, keeps your PC’s address and that key, and connects to nothing else. When you press Send there, it brings that one clip or picture to the phone and hands it to the app you pick. That copy is replaced the next time you send one.
 
 Every server on the internet you connect to sees your IP address, as with any website, and handles it under its own privacy policy. All connections to the internet use HTTPS.
 
@@ -71,7 +73,7 @@ Only what you turn on or press: Boost (the power plan, and closing the apps you 
 
 ## This website
 
-This website sets no cookies, keeps nothing about you in your browser and runs no analytics, advertising or social-media pixels, so there is no cookie banner. Everything on it, fonts included, comes from this website itself. Like any website, the company hosting it may keep standard server logs (IP address, browser, pages requested) for security.
+This website sets no cookies, keeps nothing about you in your browser and runs no analytics, advertising or social-media pixels, so there is no cookie banner. Everything on it, fonts included, comes from this website itself. The look back at your visit near the end of the front page is a picture made inside the page. It is gone when you close the page, unless you save it to your PC. A link that sends a friend your crosshair carries the drawing itself, after the # sign. Browsers don't send that part to the website, so we never see it. GitHub hosts this website and Crit's downloads. Like any host, it may keep standard server logs (IP address, browser, pages requested) for security, under GitHub's own privacy statement.
 
 ## Saudi Arabia (Personal Data Protection Law)
 
@@ -88,7 +90,7 @@ Crit is a general-audience app and does not collect personal information from an
 ## Removing everything
 
 - In My PC, turn off Boost and the Tune-up switches you turned on, so your settings go back.
-- Uninstall Crit from Settings › Apps › Installed apps, and turn on Also delete my playtime, settings and pictures. That removes `%LOCALAPPDATA%\Crit` and `%LOCALAPPDATA%\gg.playcrit.app`.
+- Uninstall Crit from Settings › Apps › Installed apps, and turn on Also delete playtime, settings and pictures. That removes `%LOCALAPPDATA%\Crit` and `%LOCALAPPDATA%\gg.playcrit.app`.
 - Delete `Pictures\Screenshots\Crit` if you want your screenshots gone too. If you used Anti-Gravity 1.x, its old copy in `%LOCALAPPDATA%\Anti-Gravity` can be deleted as well.
 
 ## Changes
