@@ -14,6 +14,7 @@ Crit is made by the Crit team ("we"). For any privacy question or request, write
 - **Your Steam accounts (My PC › Accounts):** Steam's own list of accounts that signed in on this PC (`config\loginusers.vdf`: names, sign-in names and whether Steam remembers them), each one's small picture from Steam's folder, and which games each one has played here. Steam keeps every password and sign-in itself; Crit never reads, copies or keeps one. Epic Games and Roblox sign-ins are never read: Crit only opens their own account switchers.
 - **The programs running:** to notice when one of your games starts and stops (for playtime and Boost) and to list apps Boost can close, with how much memory each uses.
 - **Your PC's parts and load:** processor, graphics card, memory and its speed, screens, drives and temperatures, for My PC, Specs and the stats overlay, only while they are on screen.
+- **What's playing:** only with the Crit bar on and its Music and videos switch on: the title, artist, picture and place in the song that apps and browsers tell Windows. The bar shows it and forgets it. Nothing is kept or sent.
 - **Windows' crash log:** only when you select Why did it crash? on a game's page, to find that game's last crash or freeze. It stays on your PC.
 - **Your home network’s address for this PC, and whether Windows’ firewall lets phones reach Crit:** only for Phone (My PC › Phone).
 - **Your controller:** only while Controller check is on screen, and for moving around the app with it.
