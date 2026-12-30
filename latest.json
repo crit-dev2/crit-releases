@@ -1,7 +1,7 @@
 {
-  "version": "2.0.4",
-  "headline": "Crit 2.0.4: the Crit bar, a console start and a button to close a game.",
-  "url": "https://github.com/crit-dev2/crit-releases/releases/download/v2.0.4/Crit-Setup.exe",
-  "size": 10146816,
-  "sha256": "5746b2a9ae790dff4d36af1db4b2db96e355a8e7ae411c717af2efe1b4335f0d"
+  "version": "2.0.5",
+  "headline": "Crit 2.0.5: the Crit bar is alive.",
+  "url": "https://github.com/crit-dev2/crit-releases/releases/download/v2.0.5/Crit-Setup.exe",
+  "size": 10279936,
+  "sha256": "06227188a3914bf5a540726516ae5d85edba8b6e94f80326f75a1eb28c2a1d98"
 }
