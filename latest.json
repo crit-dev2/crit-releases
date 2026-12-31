@@ -1,7 +1,7 @@
 {
-  "version": "2.0.7",
-  "headline": "Crit 2.0.7: colors for one game, what Crit changed, before and after, and real fixes.",
-  "url": "https://github.com/crit-dev2/crit-releases/releases/download/v2.0.7/Crit-Setup.exe",
-  "size": 10797056,
-  "sha256": "ff0495981d49d780a7c90dddc9057d0140f6a40f0127a8e402b871d931a16760"
+  "version": "2.0.5",
+  "headline": "Crit 2.0.5: the Crit bar is alive.",
+  "url": "https://github.com/crit-dev2/crit-releases/releases/download/v2.0.5/Crit-Setup.exe",
+  "size": 10279936,
+  "sha256": "06227188a3914bf5a540726516ae5d85edba8b6e94f80326f75a1eb28c2a1d98"
 }
