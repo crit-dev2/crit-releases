@@ -1,7 +1,7 @@
 {
-  "version": "2.0.5",
-  "headline": "Crit 2.0.5: the Crit bar is alive.",
-  "url": "https://github.com/crit-dev2/crit-releases/releases/download/v2.0.5/Crit-Setup.exe",
-  "size": 10279936,
-  "sha256": "06227188a3914bf5a540726516ae5d85edba8b6e94f80326f75a1eb28c2a1d98"
+  "version": "2.0.6",
+  "headline": "Crit 2.0.6: lighter, Simple mode, console sounds, and a menu over the game.",
+  "url": "https://github.com/crit-dev2/crit-releases/releases/download/v2.0.6/Crit-Setup.exe",
+  "size": 10786816,
+  "sha256": "6b2b85de58b8bba1a476e0a792a3cd383e049803cf0009bc76b61e527afa1ed9"
 }
