@@ -1,7 +1,17 @@
-- **The Crit bar is alive.** It holds on to any edge of the screen, stands up at the sides or floats free. The last game's own art, the song's colors and a line of the FPS are part of it now.
-- **Make it yours.** Pick its buttons and their order, make it small or large, with or without pictures.
-- **The FPS overlay stays out of the way.** It sits right in a corner, see-through, clicks go straight through it, and its numbers hold still. It can also stay hidden until something's wrong.
-- **Everything comes out of the bar.** Saved clips and other notes come out of it, and the stats overlay flies out of it to its place. Pull the numbers off and drop them anywhere.
-- **Console mode comes back whole** after a game, also when the game was closed with the mouse.
+- **Colors for one game.** Brighter dark places, more contrast or warmer light, just for that game. Only the screen changes, and it's back to normal the moment another window is in front. Off in games with anti-cheat and in HDR.
+- **What Crit changed.** One page lists everything Crit set on this PC, each with a way back.
+- **One recorder is enough.** Crit says when Medal or another clip recorder records the same game.
+- **Lag guard is fairer.** A ping that got lost no longer slows a download.
+- **Sharing a clip** remembers the size and says what fits Discord.
+- **Controllers:** Down on the last row stays on the page, and holding B leaves Controller check.
+- **Lost? Press the question mark.** It lists what Crit can do and shows the way around. Boost, Tune-up and Startup apps are one page now, and so are the overlay and the crosshair.
+- **Crit already does this.** Got a clip recorder, a RAM cleaner or an FPS overlay? One press keeps them from starting with Windows. Nothing gets uninstalled.
+- **What costs FPS.** My PC finds slow RAM, a screen below its speed or a game on the weak graphics card, and fixes what Windows allows.
+- **Before and after.** Play the same scene twice, without Boost and with it, and see both runs side by side. When there's no difference, it says so.
+- **Boost looks first.** It closes only the apps that use something, and opens them again after the game.
+- **A menu over the game.** Alt+Shift+Q: volume, clip, overlay, close the game. Works with a controller.
+- **Console mode has sounds,** and the controller shakes a little. Both can be turned off.
+- **The FPS leaves the Crit bar as a drop,** and melts back in.
+- **Report a problem** in Preferences, under Data.
 
-Turn the bar on in Preferences › Playing. Updates come on their own. First time here? Get Crit-Setup.exe below.
+Updates come on their own. First time here? Get Crit-Setup.exe below.
